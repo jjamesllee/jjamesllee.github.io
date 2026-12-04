@@ -1135,6 +1135,12 @@
     "Suspension assembly drawing, sheet 1": "懸吊總成工程圖，第 1 張",
     "Suspension component drawing, sheet 5": "懸吊零件工程圖，第 5 張"
   },
+  "cswa": {
+    "SOLIDWORKS Design Associate (CSWA)": "SOLIDWORKS 助理工程師認證：機械設計（CSWA）",
+    "Issued November 28, 2026": "頒發日期：2026 年 11 月 28 日",
+    "Enlarge CSWA certificate": "放大 CSWA 證書",
+    "CSWA certificate awarded to Cheng-Chi Lee": "頒發予李承起的 CSWA 證書"
+  },
   "cswa_am": {
     "Certified SOLIDWORKS Associate - Additive Manufacturing (CSWA-AM)": "SOLIDWORKS 助理工程師認證：積層製造（CSWA-AM）",
     "Dassault Systèmes": "達梭系統",
@@ -1142,7 +1148,8 @@
     "Credential ID": "認證編號",
     "Enlarge CSWA-AM certificate": "放大 CSWA-AM 證書",
     "CSWA-AM certificate awarded to Cheng-Chi Lee": "頒發予李承起的 CSWA-AM 證書",
-    "III // Certifications": "III // 專業認證",
+    "II // Certifications": "II // 專業認證",
+    "III // Education": "III // 教育背景",
     "3D Printing": "3D 列印",
     "Design for Manufacturing": "製造導向設計",
     "Rapid Prototyping": "快速原型製作"

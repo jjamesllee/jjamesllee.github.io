@@ -156,6 +156,7 @@
 
 .certification-section { border-top: 1px solid var(--border); padding-top: 1.5rem; }
 .certification-section .editorial-section-heading { margin-bottom: 1rem; }
+.certification-card + .certification-card { margin-top: 1rem; }
 .certification-card { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: 1.25rem; align-items: center; padding: 1rem; border: 1px solid var(--border); border-radius: 0.75rem; background: var(--surface); }
 .certification-card__image { width: 100%; border-radius: 0.35rem; overflow: hidden; }
 .editorial-page .certification-card__image img { display: block; width: 100%; height: auto; }

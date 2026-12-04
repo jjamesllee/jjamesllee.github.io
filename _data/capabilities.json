@@ -110,6 +110,7 @@
     {
       "title": "Certifications & training",
       "items": [
+        "SOLIDWORKS Design Associate (CSWA)",
         "Certified SOLIDWORKS Associate - Additive Manufacturing (CSWA-AM)",
         "George Brown College Basic Machining Course",
         "National Lifeguard",
@@ -141,6 +142,10 @@
     "Engineering drawings"
   ],
   "training": [
+    {
+      "name": "SOLIDWORKS Design Associate (CSWA)",
+      "url": "/about/#certifications"
+    },
     {
       "name": "Certified SOLIDWORKS Associate - Additive Manufacturing (CSWA-AM)",
       "url": "/about/#certifications"

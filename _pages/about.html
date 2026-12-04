@@ -30,8 +30,30 @@ editorial: about
     <section class="skill-entry{% if category.items.size > 10 %} skill-entry--wide{% endif %}"><h3>{{ category.title }}</h3><ul>{% for skill in category.items %}<li><span>{{ skill }}</span>{% if site.data.capabilities.developing contains skill %} <small class="skill-level">Developing</small>{% endif %}</li>{% endfor %}</ul></section>
   {% endfor %}</div>
 </section>
+<section class="editorial-section certification-section" id="certifications" aria-labelledby="certifications-heading">
+  <div class="editorial-section-heading"><div><p class="page-label">II // Certifications</p><h2 id="certifications-heading">Certifications<span class="accent-period" aria-hidden="true">.</span></h2></div></div>
+  <article class="certification-card">
+    <button class="gallery-open certification-card__image" type="button" data-lightbox="{{ '/assets/images/certifications/cswa.png' | relative_url }}" aria-label="Enlarge CSWA certificate"><img src="{{ '/assets/images/certifications/cswa.png' | relative_url }}" alt="CSWA certificate awarded to Cheng-Chi Lee" width="1800" height="1273" loading="lazy"></button>
+    <div class="certification-card__body">
+      <h3>SOLIDWORKS Design Associate (CSWA)</h3>
+      <p>Dassault Systèmes</p>
+      <p>Issued November 28, 2026</p>
+      <p class="certification-card__credential"><span>Credential ID</span> <span translate="no">C-42D7RAELWQ</span></p>
+    </div>
+  </article>
+  <article class="certification-card">
+    <button class="gallery-open certification-card__image" type="button" data-lightbox="{{ '/assets/images/certifications/cswa-am.png' | relative_url }}" aria-label="Enlarge CSWA-AM certificate"><img src="{{ '/assets/images/certifications/cswa-am.png' | relative_url }}" alt="CSWA-AM certificate awarded to Cheng-Chi Lee" width="1800" height="1273" loading="lazy"></button>
+    <div class="certification-card__body">
+      <h3>Certified SOLIDWORKS Associate - Additive Manufacturing (CSWA-AM)</h3>
+      <p>Dassault Systèmes</p>
+      <p>Issued November 20, 2026</p>
+      <p class="certification-card__credential"><span>Credential ID</span> <span translate="no">C-ZEH8VWXRF3</span></p>
+    </div>
+  </article>
+</section>
+
 <section class="editorial-section education-section" aria-labelledby="education-heading">
-  <div class="editorial-section-heading"><div><p class="page-label">II // Education</p><h2 id="education-heading">Education<span class="accent-period">.</span></h2></div></div>
+  <div class="editorial-section-heading"><div><p class="page-label">III // Education</p><h2 id="education-heading">Education<span class="accent-period">.</span></h2></div></div>
   <div class="education-list">
     {% for entry in site.data.education %}
     <article class="education-entry">
@@ -58,19 +80,6 @@ editorial: about
     </article>
     {% endfor %}
   </div>
-</section>
-
-<section class="editorial-section certification-section" id="certifications" aria-labelledby="certifications-heading">
-  <div class="editorial-section-heading"><div><p class="page-label">III // Certifications</p><h2 id="certifications-heading">Certifications<span class="accent-period" aria-hidden="true">.</span></h2></div></div>
-  <article class="certification-card">
-    <button class="gallery-open certification-card__image" type="button" data-lightbox="{{ '/assets/images/certifications/cswa-am.png' | relative_url }}" aria-label="Enlarge CSWA-AM certificate"><img src="{{ '/assets/images/certifications/cswa-am.png' | relative_url }}" alt="CSWA-AM certificate awarded to Cheng-Chi Lee" width="1800" height="1273" loading="lazy"></button>
-    <div class="certification-card__body">
-      <h3>Certified SOLIDWORKS Associate - Additive Manufacturing (CSWA-AM)</h3>
-      <p>Dassault Systèmes</p>
-      <p>Issued November 20, 2026</p>
-      <p class="certification-card__credential"><span>Credential ID</span> <span translate="no">C-ZEH8VWXRF3</span></p>
-    </div>
-  </article>
 </section>
 
 <section class="editorial-section design-notes" aria-labelledby="design-notes-heading"><h2 id="design-notes-heading">A few clues behind the design<span class="accent-period" aria-hidden="true">.</span></h2><p>I’m a pretty big fan of math, and I’ve watched one too many math visualization videos. Hence the backgrounds: each page features a different pattern inspired by a mathematical idea. Hover over the background name in the footer to learn more.</p><p>I’ve also read one too many books on Greek and Norse mythology. That interest found its way into the garden timeline at the bottom of the page, with tree imagery and names inspired by Norse mythology, especially Yggdrasil, the world tree that connects its realms.</p>
