@@ -84,63 +84,31 @@
         "bullets": [
           [
             {
-              "text": "Contributing to the ",
-              "strong": false
-            },
-            {
-              "text": "C++ strategy software",
-              "strong": true
-            },
-            {
-              "text": " codebase for Sapphire, the team’s Generation 13 solar-powered vehicle, with a focus on race planning and energy management.",
+              "text": "I’m responsible for Sapphire’s C++ Race Plan Library, which represents target speeds and driving segments for the team’s Generation 13 solar car.",
               "strong": false
             }
           ],
           [
             {
-              "text": "Reviewing Sapphire’s C++ Race Plan library and tracing how the simulator receives the route and race plan and how callers use its results. The review covers Raceplan.hpp, Raceplan.tpp, and Raceplan.cpp.",
+              "text": "Reviewing how the library models World Solar Challenge route profiles, Formula Sun Grand Prix laps, and American Solar Challenge legs and optional loops. The shared interface supports route validation and JSON export.",
+              "strong": false
+            }
+          ],
+          [
+            {
+              "text": "Defining how race plans are validated against their routes and evaluated by the simulator so the optimizer can screen candidates and team members can compare driving time and battery energy across strategies.",
+              "strong": false
+            }
+          ],
+          [
+            {
+              "text": "Proposing configurable responses to constraint violations, including continuing after selected violations, reporting partial results after early stops, and choosing which metrics each run records.",
               "strong": false
             }
           ],
           [
             {
               "text": "Defining system requirements, updating C4 component and code diagrams, and documenting design choices in Architecture Decision Records.",
-              "strong": false
-            }
-          ],
-          [
-            {
-              "text": "Proposing configurable handling for speed-limit violations, motor power limits, and battery depletion, plus a way for callers to request only the metrics they need.",
-              "strong": false
-            }
-          ],
-          [
-            {
-              "text": "The proposed changes would let the team inspect what happens after a violation in manual race visualization and use strict constraints to validate candidate plans from the optimizer.",
-              "strong": false
-            }
-          ],
-          [
-            {
-              "text": "Collaborating with the Strategy Team",
-              "strong": true
-            },
-            {
-              "text": " on software solutions that connect race planning, energy management, and vehicle performance optimization.",
-              "strong": false
-            }
-          ],
-          [
-            {
-              "text": "Supporting the transition to a redesigned strategy codebase through ",
-              "strong": false
-            },
-            {
-              "text": "code review",
-              "strong": true
-            },
-            {
-              "text": ", analytical problem-solving, and independent learning to understand the new software structure.",
               "strong": false
             }
           ]

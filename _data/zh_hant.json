@@ -1135,6 +1135,25 @@
     "Suspension assembly drawing, sheet 1": "懸吊總成工程圖，第 1 張",
     "Suspension component drawing, sheet 5": "懸吊零件工程圖，第 5 張"
   },
+  "december_portfolio_update": {
+    "I’m responsible for Sapphire’s C++ Race Plan Library, which represents target speeds and driving segments for the team’s Generation 13 solar car.": "負責車隊第十三代太陽能車 Sapphire 的 C++ 賽事規劃程式庫，用來描述各路段與目標車速。",
+    "Reviewing how the library models World Solar Challenge route profiles, Formula Sun Grand Prix laps, and American Solar Challenge legs and optional loops. The shared interface supports route validation and JSON export.": "檢視程式庫如何描述世界太陽能車挑戰賽的路線行駛計畫、Formula Sun Grand Prix 的圈數規劃，以及美國太陽能車挑戰賽的賽段與選跑迴圈。共用介面支援路線驗證與 JSON 匯出。",
+    "Defining how race plans are validated against their routes and evaluated by the simulator so the optimizer can screen candidates and team members can compare driving time and battery energy across strategies.": "定義賽事計畫的路線驗證與模擬評估方式，讓最佳化工具能篩選候選計畫，也讓隊員能比較不同策略的行車時間與電池電量。",
+    "Proposing configurable responses to constraint violations, including continuing after selected violations, reporting partial results after early stops, and choosing which metrics each run records.": "提出可設定的限制違規處理方式，包括在特定違規後繼續模擬、提早停止時回報部分結果，以及選擇每次模擬要記錄的指標。",
+    "Responsible for Sapphire’s C++ Race Plan Library": "負責 Sapphire 的 C++ 賽事規劃程式庫",
+    "Defining plan validation and simulator requirements": "定義賽事計畫驗證與模擬器需求",
+    "At Blue Sky Solar Racing, I’m responsible for Sapphire’s C++ Race Plan Library, which models how the solar car drives a course and supports optimizer validation and manual strategy comparisons.": "在 Blue Sky Solar Racing，我負責 Sapphire 的 C++ 賽事規劃程式庫。這套程式庫描述太陽能車如何行駛賽道，支援最佳化工具驗證及手動比較策略。",
+    "I developed this simulator as an individual recruitment project using a supplied framework and datasets. My current work with Blue Sky Solar Racing is on Sapphire’s C++ Race Plan Library.": "我使用提供的框架與資料集，獨立完成這個招募專題的模擬器。目前我在 Blue Sky Solar Racing 負責 Sapphire 的 C++ 賽事規劃程式庫。",
+    "Completed · Fall 2026": "已完成 · 2026 年秋季",
+    "SOLIDWORKS Design Professional (CSWP)": "SOLIDWORKS 專業工程師認證：機械設計（CSWP）",
+    "Issued December 19, 2026": "頒發日期：2026 年 12 月 19 日",
+    "Enlarge CSWP certificate": "放大 CSWP 證書",
+    "CSWP certificate awarded to Cheng-Chi Lee": "頒發予李承起的 CSWP 證書",
+    "SOLIDWORKS Sustainability Associate (CSWA-S)": "SOLIDWORKS 助理工程師認證：永續設計（CSWA-S）",
+    "Issued December 6, 2026": "頒發日期：2026 年 12 月 6 日",
+    "Enlarge CSWA-S certificate": "放大 CSWA-S 證書",
+    "CSWA-S certificate awarded to Cheng-Chi Lee": "頒發予李承起的 CSWA-S 證書"
+  },
   "cswa": {
     "SOLIDWORKS Design Associate (CSWA)": "SOLIDWORKS 助理工程師認證：機械設計（CSWA）",
     "Issued November 28, 2026": "頒發日期：2026 年 11 月 28 日",

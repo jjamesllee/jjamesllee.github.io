@@ -56,7 +56,7 @@ The World Solar Challenge is a roughly 3,000 km race from Darwin to Adelaide in 
 
 The simulator also needed to handle practical details that affect an entire race: aerodynamic and rolling losses, elevation changes, solar generation while driving and stopped, overnight charging, a 5.2 kWh battery limit, nine mandatory 30-minute control stops, and the time-zone offset between the weather data and local race time.
 
-This was an **individual recruitment project**, built from a supplied framework and datasets. The work shown here is my simulation and strategy development, rather than a claim of membership on the racing team or deployment on its vehicle.
+I developed this simulator as an individual recruitment project using a supplied framework and datasets. My current work with Blue Sky Solar Racing is on Sapphire’s C++ Race Plan Library.
 
 </section>
 <section id="solar-strategy" markdown="1">
